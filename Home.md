@@ -2,22 +2,22 @@ Welcome to the Kiteretsu wiki!
 
 ## Purpose
 
-This app is to daily record pet's (usually cat/dog) breath rate. Monitoring this can avoid some diseases (e.g. cat's HCM) happen or become worse. Higher breath rate is a kind of alert
+This app is to daily/weekly record pet's (usually cat/dog) breath rate. Monitoring this can avoid some diseases (e.g. cat's HCM) happen or become worse. Higher breath rate is a kind of alert.
 
 ## Features
 
-- support iOS and Android
+- Support iOS and Android
 - Use Facebook account to login.
 - Add/Edit/Remove a pet including some fields, e.g. name and age. 
 - Authorize other people to manage the records.
 - Add/Remove a Record including some fields, e.g. recordTime, sleep/rest mode, per minute breath rate. 
-- Direct input a recodd or use a countdown vibration timer to help
+- Directly input a record or use a countdown vibration timer to help
 - Statistics: first20Avg (baseline), last20Avg, TotalAvg, 
 - Time-series (Line) Chart with tooltips
 
 ## Possible feature backlog 
 
-- [engineer] Use CodePush for update mechanism.
+- [engineer] Use Microsoft's CodePush for update mechanism.
 - Use AI (motion detection) to automatically record breath rate on an embedded device or an available mobile phone
 - optional note field for 1 record
 - community
