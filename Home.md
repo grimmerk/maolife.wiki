@@ -25,6 +25,8 @@ Welcome to the Kiteretsu wiki!
 
 <img src="https://github.com/grimmer0125/grimmer0125.github.io/blob/master/images/kiteretsu/login.png" width="480">
 
+<img src="https://github.com/grimmer0125/grimmer0125.github.io/blob/master/images/kiteretsu/Registration.png" width="480">
+
 <img src="https://github.com/grimmer0125/grimmer0125.github.io/blob/master/images/kiteretsu/petlist.png" width="480">
 
 <img src="https://github.com/grimmer0125/grimmer0125.github.io/blob/master/images/kiteretsu/petdetail.png" width="480">
