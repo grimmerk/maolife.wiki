@@ -24,7 +24,7 @@ This app is to daily/weekly record pet's (usually cat/dog) breath rate. Monitori
 - "zoom in" of the chart
 - Use AI (motion detection) to automatically record breath rate on an embedded device or an available mobile phone
 - optional note field for 1 record
-- community/social 
+- community/social/chat 
 - profile picture of a pet
 - export data 
 - web version
