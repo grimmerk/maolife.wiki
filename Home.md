@@ -29,6 +29,7 @@ This app is to daily/weekly record pet's (usually cat/dog) breath rate. Monitori
 - export data 
 - web version
 - more fields of a pet, e.g. cat or dog, breeds
+- show/embed google calendar data
 
 ## Screenshots 
 
