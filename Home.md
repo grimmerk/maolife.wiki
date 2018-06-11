@@ -23,6 +23,7 @@ This app is to daily/weekly record pet's (usually cat/dog) breath rate. Monitori
 
 - [engineer] Use Microsoft's [CodePush](https://github.com/Microsoft/code-push) for update mechanism.
 - [engineer] Use https://github.com/i18next/react-i18next instead of the current one
+- [engineer] Upgrade Gradle
 - "zoom in" of the chart
 - Use AI (motion detection) to automatically record breath rate on an embedded device or an available mobile phone
 - optional note field for 1 record
@@ -31,6 +32,13 @@ This app is to daily/weekly record pet's (usually cat/dog) breath rate. Monitori
 - web version
 - more fields of a pet, e.g. cat or dog, breeds
 - show/embed google calendar data for client-veterinarian appointment
+
+## Tutorial videos which teach how to measure respiration rate
+
+- https://www.youtube.com/watch?v=uEptzj6G-Jk
+- https://www.youtube.com/watch?v=ZwfQh8ldyGM 
+- https://www.youtube.com/watch?v=f4SBwD4JzFQ
+- https://www.youtube.com/watch?v=_TfJhRh-OLA
 
 ## Screenshots 
 
