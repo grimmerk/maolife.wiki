@@ -6,7 +6,7 @@ This app is to daily/weekly record pet's (usually cat/dog) breath rate. Monitori
 
 ## Features
 
-- Support iOS and Android
+- Support iOS and Android and synchronize everything using realtime Google Firebase Database
 - Use Facebook account to login.
 - Add/Edit/Remove a pet including some fields, e.g. name and age. 
 - Authorize other people to manage the records.
