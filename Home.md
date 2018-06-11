@@ -22,6 +22,7 @@ This app is to daily/weekly record pet's (usually cat/dog) breath rate. Monitori
 ## Possible feature backlog 
 
 - [engineer] Use Microsoft's [CodePush](https://github.com/Microsoft/code-push) for update mechanism.
+- [engineer] Use https://github.com/i18next/react-i18next instead of the current one
 - "zoom in" of the chart
 - Use AI (motion detection) to automatically record breath rate on an embedded device or an available mobile phone
 - optional note field for 1 record
