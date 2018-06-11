@@ -17,6 +17,7 @@ This app is to daily/weekly record pet's (usually cat/dog) breath rate. Monitori
 - show owner list 
 - i18n (English and Traditional Chinese)
 - tutorial videos to teach how to measure
+- export data 
 
 ## Possible feature backlog 
 
@@ -26,10 +27,9 @@ This app is to daily/weekly record pet's (usually cat/dog) breath rate. Monitori
 - optional note field for 1 record
 - community/social/chat 
 - profile picture of a pet
-- export data 
 - web version
 - more fields of a pet, e.g. cat or dog, breeds
-- show/embed google calendar data
+- show/embed google calendar data for client-veterinarian appointment
 
 ## Screenshots 
 
