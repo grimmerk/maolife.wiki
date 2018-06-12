@@ -2,7 +2,7 @@ Welcome to the Kiteretsu wiki!
 
 ## Purpose
 
-This app is to daily/weekly record pet's (usually cat/dog) breath rate. Monitoring this can avoid some diseases (e.g. cat's HCM) happen or become worse. Higher breath rate is a kind of alert.
+This app is to daily/weekly record pet's (usually cat/dog) breath rate. Monitoring this can avoid some diseases (e.g. cat's HCM, or dog's mitral valve disease) happen or become worse. Higher breath rate is a kind of alert.
 
 ## Features
 
@@ -10,7 +10,7 @@ This app is to daily/weekly record pet's (usually cat/dog) breath rate. Monitori
 - Use Facebook account to login.
 - Add/Edit/Remove a pet including some fields, e.g. name and age. 
 - Authorize other people to manage the records.
-- Add/Remove a Record including some fields, e.g. recordTime, sleep/rest mode, per minute breath rate. 
+- Add/Remove a Record including some fields, e.g. recordTime, sleep/rest mode (SPR,RRR), per minute breath rate. 
 - Directly input a record or use a countdown vibration timer to help
 - Statistics: first20Avg (baseline), last20Avg, TotalAvg, 
 - Time-series (Line) Chart with tooltips
@@ -40,6 +40,10 @@ This app is to daily/weekly record pet's (usually cat/dog) breath rate. Monitori
 - [Calgary Veterinarian discusses Resting Respiratory Rate and app](https://www.youtube.com/watch?v=ZwfQh8ldyGM)
 - [Counting the Resting Respiratory Rate](https://www.youtube.com/watch?v=f4SBwD4JzFQ)
 - [計算犬貓休息時呼吸次數](https://www.youtube.com/watch?v=_TfJhRh-OLA)
+
+## References
+
+- [https://www.ncbi.nlm.nih.gov/pubmed/24004231](Sleeping and resting respiratory rates in dogs with subclinical heart disease)
 
 ## Screenshots 
 
