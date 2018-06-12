@@ -2,7 +2,7 @@ Welcome to the Kiteretsu wiki!
 
 ## Purpose
 
-This app is to daily/weekly record pet's (usually cat/dog) breath rate. Monitoring this can avoid some diseases (e.g. cat's HCM, or dog's mitral valve disease) happen or become worse. Higher breath rate is a kind of alert.
+This app is to daily/weekly record pet's (usually cat/dog) breath rate. Monitoring this can avoid some diseases (e.g. cat's HCM, or dog's mitral valve disease) happen or become worse. Too Higher/Lower breath rate is a kind of alert.
 
 ## Features
 
