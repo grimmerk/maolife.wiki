@@ -36,10 +36,10 @@ This app is to daily/weekly record pet's (usually cat/dog) breath rate. Monitori
 
 ## Tutorial videos which teach how to measure respiration rate
 
-- https://www.youtube.com/watch?v=uEptzj6G-Jk
-- https://www.youtube.com/watch?v=ZwfQh8ldyGM 
-- https://www.youtube.com/watch?v=f4SBwD4JzFQ
-- https://www.youtube.com/watch?v=_TfJhRh-OLA
+- [How to Measure a Resting Respiratory Rate in a Dog](https://www.youtube.com/watch?v=uEptzj6G-Jk)
+- [Calgary Veterinarian discusses Resting Respiratory Rate and app](https://www.youtube.com/watch?v=ZwfQh8ldyGM)
+- [Counting the Resting Respiratory Rate](https://www.youtube.com/watch?v=f4SBwD4JzFQ)
+- [計算犬貓休息時呼吸次數](https://www.youtube.com/watch?v=_TfJhRh-OLA)
 
 ## Screenshots 
 
