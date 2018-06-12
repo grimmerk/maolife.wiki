@@ -21,6 +21,7 @@ This app is to daily/weekly record pet's (usually cat/dog) breath rate. Monitori
 
 ## Possible feature backlog 
 
+- Sign up and reset password
 - [engineer] Use Microsoft's [CodePush](https://github.com/Microsoft/code-push) for update mechanism.
 - [engineer] Use https://github.com/i18next/react-i18next instead of the current one
 - [engineer] Upgrade Gradle
