@@ -43,7 +43,7 @@ This app is to daily/weekly record pet's (usually cat/dog) breath rate. Monitori
 
 ## References
 
-- [https://www.ncbi.nlm.nih.gov/pubmed/24004231](Sleeping and resting respiratory rates in dogs with subclinical heart disease)
+- [Sleeping and resting respiratory rates in dogs with subclinical heart disease](https://www.ncbi.nlm.nih.gov/pubmed/24004231)
 
 ## Screenshots 
 
