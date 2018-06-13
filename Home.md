@@ -8,6 +8,7 @@ This app is to daily/weekly record pet's (usually cat/dog) breath rate. Monitori
 
 - Support iOS and Android and synchronize everything using realtime Google Firebase Database
 - Use Facebook account to login.
+- Email Sign up and reset password
 - Add/Edit/Remove a pet including some fields, e.g. name and age. 
 - Authorize other people to manage the records.
 - Add/Remove a Record including some fields, e.g. recordTime, sleep/rest mode (SPR,RRR), per minute breath rate. 
@@ -21,7 +22,6 @@ This app is to daily/weekly record pet's (usually cat/dog) breath rate. Monitori
 
 ## Possible feature backlog 
 
-- Sign up and reset password
 - [engineer] Use Microsoft's [CodePush](https://github.com/Microsoft/code-push) for update mechanism.
 - [engineer] Use https://github.com/i18next/react-i18next instead of the current one
 - [engineer] Upgrade Gradle
