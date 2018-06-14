@@ -1,4 +1,4 @@
-Welcome to the Kiteretsu wiki!
+Welcome to the maolife wiki!
 
 ## Purpose
 
@@ -26,6 +26,7 @@ This app is to daily/weekly record pet's (usually cat/dog) breath rate. Monitori
 - [engineer] Use https://github.com/i18next/react-i18next instead of the current one
 - [engineer] Upgrade Gradle
 - "zoom in" of the chart
+- another button let you click one time when you measure 1 breath so that you do not remember how many within 1 min
 - Use AI (motion detection) to automatically record breath rate on an embedded device or an available mobile phone
 - optional note field for 1 record
 - community/social/chat 
@@ -40,6 +41,11 @@ This app is to daily/weekly record pet's (usually cat/dog) breath rate. Monitori
 - [Calgary Veterinarian discusses Resting Respiratory Rate and app](https://www.youtube.com/watch?v=ZwfQh8ldyGM)
 - [Counting the Resting Respiratory Rate](https://www.youtube.com/watch?v=f4SBwD4JzFQ)
 - [計算犬貓休息時呼吸次數](https://www.youtube.com/watch?v=_TfJhRh-OLA)
+
+## Some Applications to help monitoring Resting Respiratory Rate
+
+- https://itunes.apple.com/tw/app/your-dogs-heart-resting-respiratory-rate/id593676501?l=zh&mt=8
+- https://play.google.com/store/apps/details?id=com.happydoublec.cocobreathingrate&hl=en_US 
 
 ## References
 
