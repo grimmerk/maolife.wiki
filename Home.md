@@ -19,6 +19,7 @@ This app is to daily/weekly record pet's (usually cat/dog) breath rate. Monitori
 - i18n (English and Traditional Chinese)
 - tutorial videos to teach how to measure
 - export data 
+- simple web app to view the charts of exported data from mobile
 
 ## Possible feature backlog 
 
@@ -27,12 +28,12 @@ This app is to daily/weekly record pet's (usually cat/dog) breath rate. Monitori
 - [engineer] Use https://github.com/i18next/react-i18next instead of the current one
 - [engineer] Upgrade Gradle
 - "zoom in" of the chart
-- another button let you click one time when you measure 1 breath so that you do not remember how many within 1 min
+- another button lets you click one time when you measure 1 breath so that you do not remember how many within 1 min
 - Use AI (motion detection) to automatically record breath rate on an embedded device or an available mobile phone
 - optional note field for 1 record
 - community/social/chat 
 - profile picture of a pet
-- web version
+- full web version
 - more fields of a pet, e.g. cat or dog, breeds
 - show/embed google calendar data for client-veterinarian appointment
 - search/"sort by owner KID alphabetical order" pet list
