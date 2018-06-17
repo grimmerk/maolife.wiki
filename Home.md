@@ -59,6 +59,8 @@ This app is to daily/weekly record pet's (usually cat/dog) breath rate. Monitori
 
 ## Screenshots 
 
+**The below is old version**, please take a look on https://play.google.com/store/apps/details?id=com.lifeoverflow.maolife
+
 <img src="https://github.com/grimmer0125/grimmer0125.github.io/blob/master/images/kiteretsu/login.png" width="480">
 
 <img src="https://github.com/grimmer0125/grimmer0125.github.io/blob/master/images/kiteretsu/Registration.png" width="480">
