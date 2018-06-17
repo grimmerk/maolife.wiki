@@ -23,6 +23,7 @@ This app is to daily/weekly record pet's (usually cat/dog) breath rate. Monitori
 
 ## Possible feature backlog 
 
+- Show single point if there is only one record (currently it will not show in this case)
 - SMS account
 - use iOS sharing to export data
 - other kinds of measures/records
