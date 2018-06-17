@@ -23,6 +23,9 @@ This app is to daily/weekly record pet's (usually cat/dog) breath rate. Monitori
 
 ## Possible feature backlog 
 
+- SMS account
+- use iOS sharing to export data
+- other kinds of measures/records
 - [engineer] try https://github.com/invertase/react-native-firebase instead
 - [engineer] Use Microsoft's [CodePush](https://github.com/Microsoft/code-push) for update mechanism.
 - [engineer] Use https://github.com/i18next/react-i18next instead of the current one
