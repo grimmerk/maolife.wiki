@@ -21,6 +21,8 @@ This app is to daily/weekly record pet's (usually cat/dog) breath rate. Monitori
 - export data 
 - simple web app to view the charts of exported data from mobile
 
+Web: https://lifeoverflow.github.io/maolife-web
+
 ## Possible feature backlog 
 
 - Show single point if there is only one record (currently it will not show in this case)
