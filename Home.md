@@ -21,7 +21,10 @@ This app is to daily/weekly record pet's (usually cat/dog) breath rate. Monitori
 - export data 
 - simple web app to view the charts of exported data from mobile
 
-Web: https://lifeoverflow.github.io/maolife-web
+## Download links
+- Web: https://lifeoverflow.github.io/maolife-web
+- iOS: https://itunes.apple.com/app/maolife/id1397714182
+- Android: https://play.google.com/store/apps/details?id=com.lifeoverflow.maolife 
 
 ## Possible feature backlog 
 
@@ -42,7 +45,7 @@ Web: https://lifeoverflow.github.io/maolife-web
 - full web version
 - more fields of a pet, e.g. cat or dog, breeds
 - show/embed google calendar data for client-veterinarian appointment
-- search/"sort by owner KID alphabetical order" pet list
+- search "sort by owner KID alphabetical order" pet list
 
 ## Tutorial videos which teach how to measure respiration rate
 
@@ -55,6 +58,7 @@ Web: https://lifeoverflow.github.io/maolife-web
 
 - https://itunes.apple.com/tw/app/your-dogs-heart-resting-respiratory-rate/id593676501?l=zh&mt=8
 - https://play.google.com/store/apps/details?id=com.happydoublec.cocobreathingrate&hl=en_US 
+- https://play.google.com/store/apps/details?id=com.ceva.cardalisv2 & https://itunes.apple.com/tw/app/cardalis/id569166179?platform=iphone&preserveScrollPosition=true#platform/iphone 
 
 ## References
 
